@@ -5,4 +5,8 @@
 ## 2. Формат входных и выходных данных.
 Для упрощения ввода данных были развернуты теги HTML ''form'', а для вывода данных из БД использовалась созданная нами таблица. Для лучшего восприятия интерфейса приложения к HTML тегам подключались CSS файлы 
 ### Пример выходных данных:
-https://drive.google.com/file/d/1y-vxr34d22IQm703-WS6WswC4ObgnMDi/view?usp=sharing
+https://drive.google.com/open?id=18BVNKHbZrmtx2NMhlrnSq3CgU9rr2Cf8
+https://drive.google.com/open?id=1DqXmcPmJ5A-zqJJY7gtq-WQ39OkS0esw
+### Примеры входных данных:
+https://drive.google.com/open?id=1xaAhyWNK-l3k6g93SxAlOE8_5bjLW6vk
+https://drive.google.com/open?id=1y-vxr34d22IQm703-WS6WswC4ObgnMDi
