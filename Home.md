@@ -10,3 +10,15 @@ https://drive.google.com/open?id=1DqXmcPmJ5A-zqJJY7gtq-WQ39OkS0esw
 ### Примеры входных данных:
 https://drive.google.com/open?id=1xaAhyWNK-l3k6g93SxAlOE8_5bjLW6vk
 https://drive.google.com/open?id=1y-vxr34d22IQm703-WS6WswC4ObgnMDi
+### Разворачивание нашей среды на Linux:
+Обязательные требования:
+Предъустановленый пакет: LAMP
+Менеджер пакетов PHP: composer
+Действия: 
+1.Cкачиваем ToDo list с GitHub: git clone https://github.com/DmitryKis/todo.git ;
+2.Разворачиваем проект с помощью команды composer install ;
+3.Настраиваем базу данных MySQL в .env
+4.Создаём таблицу базы данных командой bin/console doctrine:database:create
+5.Обновляем все поля таблицы базы bin/console database:schema:update --force
+6.Запускаем локальный сервер bin/console server:start
+7.Всё готово к работе
