@@ -12,7 +12,7 @@ https://drive.google.com/open?id=1xaAhyWNK-l3k6g93SxAlOE8_5bjLW6vk
 https://drive.google.com/open?id=1y-vxr34d22IQm703-WS6WswC4ObgnMDi
 ## 3. Разворачивание нашей среды на Linux:
 Обязательные требования:
-Предъустановленый пакет: LAMP
+Предустановленый пакет: LAMP
 Менеджер пакетов PHP: composer
 ### Действия: 
 <p></p>
