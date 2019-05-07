@@ -20,6 +20,6 @@ https://drive.google.com/open?id=1y-vxr34d22IQm703-WS6WswC4ObgnMDi
 <p>2.Разворачиваем проект с помощью команды composer install ;</p>
 <p>3.Настраиваем базу данных MySQL в .env</p>
 <p>4.Создаём таблицу базы данных командой bin/console doctrine:database:create</p>
-<p>5.Обновляем все поля таблицы базы bin/console database:schema:update --force</p>
+<p>5.Обновляем все поля таблицы базы bin/console doctrine:schema:update --force</p>
 <p>6.Запускаем локальный сервер bin/console server:start</p>
 <p>7.Всё готово к работе</p>
